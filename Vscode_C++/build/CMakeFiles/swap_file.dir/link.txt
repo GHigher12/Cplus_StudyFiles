@@ -1,0 +1,3 @@
+D:\Exe\CMake\bin\cmake.exe -E rm -f CMakeFiles\swap_file.dir/objects.a
+D:\Exe\mingw64\bin\ar.exe qc CMakeFiles\swap_file.dir/objects.a @CMakeFiles\swap_file.dir\objects1
+D:\Exe\mingw64\bin\g++.exe -g -Wl,--whole-archive CMakeFiles\swap_file.dir/objects.a -Wl,--no-whole-archive -o swap_file.exe -Wl,--out-implib,libswap_file.dll.a -Wl,--major-image-version,0,--minor-image-version,0 @CMakeFiles\swap_file.dir\linkLibs.rsp

@@ -1,0 +1,27 @@
+/********************************************************************************
+* @author: GHigher
+* @Software: CLion
+* @date: 2022/12/15 19:28
+* @version: 1.0
+* @description: manager
+********************************************************************************/
+#include "manager.h"
+
+Manager::Manager(int id, string name, int did)
+{
+    this->m_Id = id;
+    this->m_Name = name;
+    this->m_DeptId = did;
+}
+void Manager::ShowInfo()
+{
+    cout<<"职工编号: "<<this->m_Id
+    <<"\t职工姓名: "<<this->m_Name
+    <<"\t岗位: "<<this->getDeptName()
+    <<"\t岗位名称:完成老板交给的任务, 并发布给员工"<<endl;
+}
+string Manager::getDeptName()
+{
+    return string("经理");
+}
+

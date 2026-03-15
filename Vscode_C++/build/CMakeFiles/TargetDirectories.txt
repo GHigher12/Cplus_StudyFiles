@@ -1,0 +1,3 @@
+D:/C++_CLion/Vscode_C++/build/CMakeFiles/swap_file.dir
+D:/C++_CLion/Vscode_C++/build/CMakeFiles/edit_cache.dir
+D:/C++_CLion/Vscode_C++/build/CMakeFiles/rebuild_cache.dir

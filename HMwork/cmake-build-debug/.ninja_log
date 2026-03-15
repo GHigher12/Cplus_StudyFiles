@@ -1,0 +1,6 @@
+# ninja log v5
+1	129	6884067340239197	CMakeFiles/HMwork.dir/library.c.obj	3a98d03d65d5e525
+131	1040	6884067349359432	libHMwork.a	220e254ab37086ec
+1	134	6884070941901813	CMakeFiles/HMwork.dir/demo.c.obj	b164dc136f270a6e
+17	147	6884070942051829	CMakeFiles/HMwork.dir/add.c.obj	4cb4f06d007751f4
+147	409	6884070944632001	HMwork.exe	7aef5a039c46ad86

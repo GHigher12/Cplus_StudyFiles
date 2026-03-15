@@ -1,0 +1,12 @@
+[
+{
+  "directory": "D:/C++_CLion/Vscode_C++/build",
+  "command": "D:\\Exe\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\swap_file.dir\\main.cpp.obj -c D:\\C++_CLion\\Vscode_C++\\main.cpp",
+  "file": "D:/C++_CLion/Vscode_C++/main.cpp"
+},
+{
+  "directory": "D:/C++_CLion/Vscode_C++/build",
+  "command": "D:\\Exe\\mingw64\\bin\\g++.exe   -g -o CMakeFiles\\swap_file.dir\\swap.cpp.obj -c D:\\C++_CLion\\Vscode_C++\\swap.cpp",
+  "file": "D:/C++_CLion/Vscode_C++/swap.cpp"
+}
+]
